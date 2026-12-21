@@ -34,17 +34,11 @@ Tap or press Space to fly through the gaps. How far can you get?
 **🕹️ 飞翔的小鸟** &nbsp; · &nbsp; [直接试玩](https://veky43.github.io/flappy-bird-game/) · [源码](https://github.com/VeKy43/flappy-bird-game)  
 轻点屏幕或按空格键，让小鸟穿过管道。看看一局能飞多远。
 
-<img src="./assets/veky-seasons.svg#film" width="100%" alt="A clapperboard and original noir storyboards of a train arriving and a passenger at the window.">
+<a name="film"></a><a name="影视创作"></a>
 
-### Film
+<img src="./assets/veky-seasons.svg#film" width="100%" alt="A clapperboard, a film reel, a camera lens and two storyboard panels on a wooden desk.">
 
-**🎬 Storyboard · Rain at the Station**  
-A train pulls in. Hold on the man waiting on the platform, his back to us. Cut to a close-up of a woman looking out through the rain-streaked window. Does she see him?
-
-### 影视创作
-
-**🎬 两格分镜 · 雨中站台**  
-列车缓缓进站。一个男人独自站在月台上，背对镜头。切到特写，雨水顺着车窗滑落，车里的女人回过头。她看见他了吗？
+### Film · 影视创作
 
 <img src="./assets/veky-seasons.svg#studio" width="100%" alt="A pixel artist adds a star beside a tiny astronaut. The city outside changes with the seasons.">
 
