@@ -1,4 +1,4 @@
-![VeKy · BUILD WHAT I IMAGINE. A day and a night in each season over a mountain lake.](./assets/veky-four-days.svg)
+<img src="./assets/veky-seasons.svg#lookout" width="100%" alt="VeKy · BUILD WHAT I IMAGINE. Four seasons at the lookout.">
 
 **Hi, I’m VeKy.** &nbsp; · &nbsp; [中文 ↓](#中文)
 
@@ -47,3 +47,9 @@ My team and I mapped the data relationships, completed the ER diagram and SQL qu
 
 **🗺️ 旅行社数据库系统**  
 我和小组一起梳理业务数据关系，补全 E-R 图和 SQL 查询，把前后端串成一套完整的演示流程。
+
+<img src="./assets/veky-seasons.svg#game" width="100%" alt="A cat leaps across a dungeon on a handheld console, surrounded by four illustrated cartridges.">
+
+<img src="./assets/veky-seasons.svg#film" width="100%" alt="A clapperboard and original noir storyboards of a train arriving and a passenger at the window.">
+
+<img src="./assets/veky-seasons.svg#studio" width="100%" alt="A pixel artist adds a star beside a tiny astronaut. The city outside changes with the seasons.">
